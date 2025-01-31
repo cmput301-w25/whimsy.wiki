@@ -1,8 +1,8 @@
 ## Meeting-1: 29th January, 2025
-* Finished everything for Project Part-1. 
-* Completed the repository setup and entered our information in README file.
-* Created a Scrum Board and entered all the necessary user story tasks.
+* Completed all tasks for Project Part 1.
+* Successfully set up the repository and documented relevant information in the README file.
+* Created a Scrum Board and added all required user story tasks.
 
 ### Tasks for next meeting: 
-* Create a plan for Project Part-2. 
-* Get a head start on task distribution among the team members. 
+* Develop a plan for Project Part 2.
+* Begin task distribution among team members.
