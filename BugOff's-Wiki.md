@@ -3,6 +3,6 @@
 * Completed the repository setup and entered our information in ReadME file.
 * Created a Scrum Board and entered all the necessary user story tasks.
 
-# Tasks for next meeting: 
+### Tasks for next meeting: 
 * Create a plan for Project Part-2. 
 * Get a head start on task distribution among the team members. 
