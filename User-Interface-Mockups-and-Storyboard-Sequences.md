@@ -1,5 +1,5 @@
 # UI Mockups
-![UImockup](https://github.com/user-attachments/assets/4537507f-ac16-4a69-b71a-18f881ed6698)
+![UImockup-2](https://github.com/user-attachments/assets/4abd4511-b111-4fd3-8407-c5533ec34c3b)
 
 # Storyboard Sequences
-![story-2](https://github.com/user-attachments/assets/637ff8de-da58-47eb-8d13-828c2ca60f81)
+![story-3](https://github.com/user-attachments/assets/477de580-e6d9-495b-a063-a896c515b9d3)
