@@ -1,6 +1,6 @@
-# Welcome to Our Project Wiki! 🎉  
+# Welcome to BugOff's Wiki! 🎉  
 
-Explore our project's key components through the links below.  
+Explore Whimsy's key components through the links below.  
 
 ## 🚀 Quick Navigation  
 
