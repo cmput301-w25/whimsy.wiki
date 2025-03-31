@@ -1,11 +1,9 @@
-Welcome!!!!
+# Welcome to Our Project Wiki! 🎉  
 
-_**Quick Navigation Links**_
+Explore our project's key components through the links below.  
 
-* [BugOff's Wiki](https://github.com/cmput301-w25/project-bugoff/wiki/BugOff's-Wiki)
+## 🚀 Quick Navigation  
 
-* [Object Oriented Analysis](https://github.com/cmput301-w25/project-bugoff/wiki/Object-Oriented-Analysis)
-
-* [UI Mockups](https://github.com/cmput301-w25/project-bugoff/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
-
-* [Work Distribution](https://github.com/cmput301-w25/project-bugoff/wiki/Work-Distribution)
+- [📌 Object-Oriented Analysis](https://github.com/cmput301-w25/project-bugoff/wiki/Object-Oriented-Analysis)  
+- [🎨 UI Mockups & Storyboards](https://github.com/cmput301-w25/project-bugoff/wiki/User-Interface-Mockups-and-Storyboard-Sequences)  
+- [👥 Work Distribution](https://github.com/cmput301-w25/project-bugoff/wiki/Work-Distribution)  
