@@ -30,5 +30,5 @@
 * **_Jashanveer_** – Developed the home page and integrated the ability to add comments to mood events.  
 * **_Kabirvansh_** – Implemented the requests functionality and developed the 'generate image' feature as a standout element of the app.  
 * **_Bhavjot_** – Finalized the project by refining details, merging all branches, and implementing the private/public visibility settings for mood events.  
-* **_Gunkirat_** – Developed offline functionality, conducted testing, and implemented the 'suggested users' feature as a key enhancement.  
+* **_Gunkirat_** – Developed offline functionality, conducted testing, and implemented the followed moods and 'suggested users' feature as a key enhancement.  
 * **_Harshmanpreet_** – Assisted with thorough testing to ensure app stability and performance.  
